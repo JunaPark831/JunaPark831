@@ -14,6 +14,10 @@ Agentic AI와 LLM 추론 최적화를 공부하는 학부생입니다.
 - **KHU Valley Start-Up 9기** · 2024 · 팀 Bliss 기획, 성장팀상 수상
 - **KHUthon 2022** · 2022 · 우수상 수상 (팀)
 
+## 자격증
+
+- **SQL 개발자 (SQLD)**
+
 ## 알고리즘
 
 [![solved.ac 티어](https://mazassumnida.wtf/api/mini/generate_badge?boj=juna831)](https://solved.ac/profile/juna831) 백준 [juna831](https://www.acmicpc.net/user/juna831)
