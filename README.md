@@ -10,8 +10,7 @@ Agentic AI와 LLM 추론 최적화를 공부하는 학부생입니다.
 
 ## 활동
 
-- **캡스톤디자인** · 2026 · LLM KV 캐시 압축 재현 연구
-- **몰입심화학습 (On-Device AI)** · 2026 · Speculative decoding 팀 연구
+- **캡스톤디자인 (TACK)** · 2026 · LLM KV 캐시 압축 재현 연구
 - **KHU Valley Start-Up 9기** · 2024 · 팀 Bliss 기획, 성장팀상 수상
 - **KHUthon 2022** · 2022 · 우수상 수상 (팀)
 
